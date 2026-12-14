@@ -1,0 +1,10 @@
+{
+  "name": "educaia",
+  "private": true,
+  "workspaces": ["apps/web"],
+  "scripts": {
+    "dev": "npm run dev --workspace @educaia/web",
+    "build": "npm run build --workspace @educaia/web",
+    "lint": "npm run lint --workspace @educaia/web"
+  }
+}

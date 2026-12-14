@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+dist/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+coverage/
+*.py[cod]
+.ruff_cache/
+.mypy_cache/
+apps/api/alembic/versions/*.pyc

@@ -1,0 +1,1 @@
+This folder contains the Alembic migration environment. Run migration commands from `apps/api`, for example `alembic revision --autogenerate -m "add memberships"` and `alembic upgrade head`. The initial repository intentionally has no product tables yet; tenant and user models will be introduced with the authentication phase.
